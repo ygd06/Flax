@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "618586300434",
+    "project_id": "flax-9b088",
+    "storage_bucket": "flax-9b088.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618586300434:android:84b354dacab3e1076db8cb",
+        "android_client_info": {
+          "package_name": "com.example.flax"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBScoO4WBaxSrQQFdFhetl1aQ5Z1YykvHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618586300434:android:cef523cfd495a8e06db8cb",
+        "android_client_info": {
+          "package_name": "com.flax.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBScoO4WBaxSrQQFdFhetl1aQ5Z1YykvHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
